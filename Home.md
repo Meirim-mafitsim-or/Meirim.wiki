@@ -34,7 +34,7 @@ Our goal is to build an easy-to-use website that will be used by a number of off
 - Hosting family - can register to an Shabbat and get notified when a camper is assigned for them to host.
 
 
-### 1.1.5 Use Case Diagram
+### 1.2 Use Case Diagram
 ![MeirimUseCase](https://user-images.githubusercontent.com/12383069/229877517-05d0ce51-35b3-4365-bdd3-68750f759324.svg)
 
 ## 2. FUNCTIONAL REQUIREMENTS
