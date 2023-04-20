@@ -1,5 +1,3 @@
-# CWN's and hosting families matching Use Case Template
-
 ## Name
 CWN's and hosting families matching
 
