@@ -1,4 +1,4 @@
-# Updating Shabbat details - use case template
+
 ## Name 
 ### Updating Shabbat details
 ## Brief Description
