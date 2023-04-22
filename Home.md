@@ -46,28 +46,26 @@ Our goal is to build an easy-to-use website that will be used by a number of off
 
 ### 2.1 Authentication
 
-Authentication is required for two users on the site - the association and settlement coordinator. The verification will be done using the email with which the registration was made and a password.
+Two users (association and settlement coordinator) will be authenticated using email and password.
 
 ### 2.2 DB
-- The site will be built based on information saved in the DB. Authorized users will be able to view reports and perform queries in the interface.
-- Registrations made in the past and previous placements will be saved in the DB for history use.
+The site will be based on information saved in the DB, and authorized users will be able to view reports and perform queries in the interface. Past registrations and placements will be saved in the DB for historical use.
 
 ### 2.3 Contact
 
-In the website will be the platform for the families to contact the association and vice versa. The association will be given the opportunity to send SMS messages using an API.
-
+Families and the association can contact each other through the website. The association can also send SMS messages using an API.
 
 ### 2.4 Families Experience
-Families will not have to register on the website or log in. Registration for Shabbat will be done in a simple way - a short form with defined and explained steps.
+Families can register for Shabbat in a simple way through a short form without logging in.
 
 ### 2.5 Unique Registration Pages
-The admin should be able to create a unique registration page for each Shabbat, which can be shared with families to register for the Shabbat. The registration page should include Shabbat details, registration form, and confirmation page. The admin should be able to customize the registration page look and content.
+The admin can create a unique registration page for each Shabbat with customizable content.
 
 ### 2.6 Admin Interface
-The website will include an admin interface that allows authorized users to manage Shabbats and view reports. The admin should be able to create new Shabbats, add/edit Shabbat details, and delete Shabbats as needed. The admin interface should also provide the ability to manage user accounts and access permissions. The admin interface should also provide the ability to manage CWNs information.
+Authorized users can manage Shabbats, view reports, create new Shabbats, edit details, and manage user accounts and access permissions. They can also manage CWNs information.
 
 ### 2.7 Settlement Coordinator Interface
-The website will include a settlement coordinator interface that allows authorized users to manage Shabbats, pair hosting families with CWNs, and track CWN placements. The interface should provide the ability to view CWN information and manage family placements
+Authorized users can manage Shabbats, pair hosting families with CWNs, and track CWN placements. They can also view CWN information and manage family placements.
 
 ## 3. NON-FUNCTIONAL REQUIREMENTS
 
