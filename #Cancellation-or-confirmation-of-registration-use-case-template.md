@@ -1,4 +1,4 @@
-# Cancellation or confirmation of registration use case template
+
 ## Name 
 ### Cancellation or confirmation of registration
 ## Brief Description
