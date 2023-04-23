@@ -58,14 +58,17 @@ Families and the association can contact each other through the website. The ass
 ### 2.4 Families Experience
 Families can register for Shabbat in a simple way through a short form without logging in.
 
-### 2.5 Unique Registration Pages
-The admin can create a unique registration page for each Shabbat with customizable content.
+### 2.5 Costume Registration Pages
+The admin can create a costume registration page for each Shabbat with customizable content.
 
 ### 2.6 Admin Interface
 Authorized users can manage Shabbats, view reports, create new Shabbats, edit details, and manage user accounts and access permissions. They can also manage CWNs information.
 
 ### 2.7 Settlement Coordinator Interface
 Authorized users can manage Shabbats, pair hosting families with CWNs, and track CWN placements. They can also view CWN information and manage family placements.
+
+### 2.8 Language support
+the site will support Hebrew and English languages
 
 ## 3. NON-FUNCTIONAL REQUIREMENTS
 
@@ -77,9 +80,8 @@ The system should be able to handle 500 users without performance deterioration.
 
 Each page will take up to 3 seconds to load (due to DB access).
 
-### 3.3 Ease of Use
-
-The site will be easy for users who understand Hebrew and English thanks to a large font and guided steps when performing actions.
+### 3.3 Registration of host families
+Registration of host families registration will be achieved by after two clicks.
 
 ### 3.4 User Interface
 the system will have the official organization colors
