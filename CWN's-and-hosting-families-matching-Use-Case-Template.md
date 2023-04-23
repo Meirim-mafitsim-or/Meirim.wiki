@@ -22,6 +22,7 @@ Admin, Settelment Coordinator, Hosting Family
     1. the admin or settlement coordinator can see the list of CWNs that match the family's preferences or have a history with the family
     2. The admin or settlement coordinator can select the CWNs that will be hosted by the family for the Shabbos event
 4. The admin or settlement coordinator can save the matching
+5. The system sends a message to the CWNs and the hosting families
 
 ## Alternative Flows
 - The admin or settlement coordinator can cancel the matching and return to the previous page
