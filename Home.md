@@ -40,7 +40,7 @@ Our goal is to build an easy-to-use website that will be used by a number of off
 
 
 ### 1.2 Use Case Diagram
-![UseCase](https://user-images.githubusercontent.com/12383069/233861211-7fbeb472-6db9-488e-a097-fd4dda125121.svg)
+![UseCase](https://user-images.githubusercontent.com/12383069/233861291-b7887f33-3787-4457-b67d-bf4b757103cd.svg)
 
 ## 2. FUNCTIONAL REQUIREMENTS
 
