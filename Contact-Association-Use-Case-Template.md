@@ -12,7 +12,7 @@ Hosting Family
 2. The hosting family fills the form
 3. The hosting family clicks the send button
 4. The hosting family gets a confirmation message
-5. Message is sent to the association through the messaging service API
+5. Message is sent to the association
 
 ## Alternative Flows
 - The hosting family can cancel the form and return to the previous page
