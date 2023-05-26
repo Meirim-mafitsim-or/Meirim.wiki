@@ -1,1 +1,7 @@
-ddd
+| Test Case ID | Test Case Description | Pre-Conditions | Test Steps | Test Data (inputs) | Expected Result | Actual Result | Pass/Fail |
+|--------------|----------------------|----------------|------------|--------------------|-----------------|---------------|-----------|
+| 1.1.1        | User Registration    | -              | 1. Go to the registration page.<br>2. Enter valid user details.<br>3. Submit the registration form. | User details (name, email, password) | User is registered successfully and redirected to the login page. | | |
+| 1.2.1        | User Login            | User is registered | 1. Go to the login page.<br>2. Enter valid login credentials.<br>3. Click on the login button. | Login credentials (email, password) | User is logged in successfully and redirected to the dashboard. | | |
+| 1.3.1        | Shabbat Creation     | Admin is logged in | 1. Go to the admin dashboard.<br>2. Click on the "Create New Shabbat" button.<br>3. Fill in the necessary details for the Shabbat.<br>4. Save the Shabbat. | Shabbat details (date, location, etc.) | A new Shabbat is created and added to the system successfully. | | |
+| 1.4.1        | CWN Assignment       | Settlement Coordinator is logged in | 1. Go to the settlement coordinator dashboard.<br>2. Select a Shabbat to manage.<br>3. Choose a hosting family and assign a CWN to them.<br>4. Save the assignment. | Shabbat details, hosting family, and CWN assignment | The CWN is successfully assigned to the hosting family for the specified Shabbat. | | |
+| 1.5.1        | SMS/Email Notification
