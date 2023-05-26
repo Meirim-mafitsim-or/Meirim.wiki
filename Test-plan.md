@@ -1,4 +1,4 @@
-| Test Case ID | Test Case Description | Pre-Conditions | Test Steps | Test Data (inputs) | Expected Result | Actual Result | Pass/Fail |
+| Test Case ID | Test Case Description | Pre-Conditions |                    Test Step                    | Test Data (inputs) | Expected Result | Actual Result | Pass/Fail |
 |--------------|----------------------|----------------|------------|--------------------|-----------------|---------------|-----------|
 | 1.1.1        | User Registration    | -              | 1. Go to the registration page.<br>2. Enter valid user details.<br>3. Submit the registration form. | User details (name, email, password) | User is registered successfully and redirected to the login page. | | |
 | 1.2.1        | User Login            | User is registered | 1. Go to the login page.<br>2. Enter valid login credentials.<br>3. Click on the login button. | Login credentials (email, password) | User is logged in successfully and redirected to the dashboard. | | |
